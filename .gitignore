@@ -1,0 +1,10 @@
+.godot/
+.import/
+.export/
+builds/
+*.exe
+*.pck
+.env
+.env.*
+!.env.example
+*.log
